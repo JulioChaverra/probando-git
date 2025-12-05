@@ -1,0 +1,64 @@
+ls - Listar archivos y carpetas
+Ejemplo: ls -l  # lista con detalles
+
+cd - Cambiar directorio
+Ejemplo: cd /home/usuario
+
+mkdir - Crear directorio
+Ejemplo: mkdir nueva_carpeta
+
+rm - Eliminar archivo o carpeta
+Ejemplo: rm archivo.txt
+rm -r carpeta/  # eliminar carpeta recursiva
+
+cp - Copiar archivos y carpetas
+Ejemplo: cp archivo.txt copia.txt
+cp -r carpeta1/ carpeta2/  # copiar carpeta
+
+mv - Mover o renombrar archivos
+Ejemplo: mv archivo.txt nueva_ubicacion/
+
+cat - Mostrar contenido de archivo
+Ejemplo: cat archivo.txt
+
+grep - Buscar texto en archivos
+Ejemplo: grep "texto" archivo.txt
+
+find - Buscar archivos y directorios
+Ejemplo: find /home -name "*.txt"
+
+chmod - Cambiar permisos
+Ejemplo: chmod 755 script.sh
+
+chown - Cambiar propietario
+Ejemplo: chown usuario:grupo archivo.txt
+
+ps - Mostrar procesos activos
+Ejemplo: ps aux
+
+top - Monitor de procesos en tiempo real
+Ejemplo: top
+
+sudo - Ejecutar comando con privilegios de superusuario
+Ejemplo: sudo apt update
+
+ping - Comprobar conexión a red
+Ejemplo: ping google.com
+
+wget - Descargar archivos desde Internet
+Ejemplo: wget http://ejemplo.com/archivo.zip
+
+curl - Transferir datos con URL
+Ejemplo: curl -O http://ejemplo.com/archivo.zip
+
+nano - Editor de texto simple
+Ejemplo: nano archivo.txt
+
+vi - Editor de texto avanzado
+Ejemplo: vi archivo.txt
+
+history - Ver historial de comandos
+Ejemplo: history
+
+clear - Limpiar pantalla del terminal
+Ejemplo: clear
